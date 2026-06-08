@@ -1,0 +1,2 @@
+strategy_name,num_conflicts_before,num_conflicts_after,conflict_reduction_rate,min_separation_before,min_separation_after,average_path_deviation,average_delay_cost,runtime_seconds,safety_improvement_ratio,remaining_high_risk_conflicts
+minimal_cost_candidate_avoidance,48,5,0.8958333333333334,2.1476475132222386,28.740218192957055,2780.6768098723455,5.139614656957325,1.8014098000130616,12.382185864307155,0
